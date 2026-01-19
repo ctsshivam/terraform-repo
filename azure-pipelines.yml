@@ -5,7 +5,7 @@ pool:
   vmImage: windows-latest
 
 variables:
-- group: vg-iac
+- group: vg-iac430
 
 stages:
 # -------------------------
